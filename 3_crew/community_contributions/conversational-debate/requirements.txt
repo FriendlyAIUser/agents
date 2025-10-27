@@ -4,7 +4,7 @@ aiofiles==24.1.0
     # via gradio
 aiohappyeyeballs==2.6.1
     # via aiohttp
-aiohttp==3.12.14
+aiohttp==3.13.1
     # via
     #   instructor
     #   litellm
@@ -128,7 +128,7 @@ googleapis-common-protos==1.70.0
     # via
     #   opentelemetry-exporter-otlp-proto-grpc
     #   opentelemetry-exporter-otlp-proto-http
-gradio==5.38.0
+gradio==5.49.1
     # via debate-prep-ai (pyproject.toml)
 gradio-client==1.11.0
     # via gradio
@@ -331,7 +331,7 @@ pdfminer-six==20250506
     # via pdfplumber
 pdfplumber==0.11.7
     # via crewai
-pillow==11.3.0
+pillow==12.0.0
     # via
     #   gradio
     #   pdfplumber
@@ -439,7 +439,7 @@ regex==2024.11.6
     # via
     #   crewai
     #   tiktoken
-requests==2.32.4
+requests==2.32.5
     # via
     #   huggingface-hub
     #   instructor
@@ -481,7 +481,7 @@ sniffio==1.3.1
     #   openai
 stack-data==0.6.3
     # via ipython
-starlette==0.47.1
+starlette==0.47.2
     # via
     #   fastapi
     #   gradio
@@ -547,7 +547,7 @@ urllib3==2.5.0
     # via
     #   kubernetes
     #   requests
-uv==0.8.0
+uv==0.9.5
     # via crewai
 uvicorn==0.35.0
     # via
